@@ -107,3 +107,6 @@
 
 # 2026-11-28
 - K&M AWS DEA-C01 (Practice Test 1), LC SQL 50 (Select, Basic Joins)
+
+# 2026-11-29
+- K&M AWS DEA-C01 Practice Test 1 Review
