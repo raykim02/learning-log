@@ -4,12 +4,15 @@ A daily log of what I worked on and learned (outside of project commits).
 
 ## 2026-11-30
 - LC SQL 50 (Advanced Select and Joins, Subqueries, Advanced String Functions / Regex / Clause)
+- Tutorials Dojo Section-Based Exam --Data Ingestion and Transformation (DEA-C01)
 
 ## 2026-11-29
-- K&M AWS DEA-C01 Practice Test 1 Review, LC SQL 50 (Basic Aggregate Functions, Sorting and Grouping)
+- K&M AWS DEA-C01 Practice Test 1 Review
+- LC SQL 50 (Basic Aggregate Functions, Sorting and Grouping)
 
 ## 2026-11-28
-- K&M AWS DEA-C01 (Practice Test 1), LC SQL 50 (Select, Basic Joins)
+- K&M AWS DEA-C01 (Practice Test 1)
+- LC SQL 50 (Select, Basic Joins)
 
 ## 2026-11-27
 - K&M AWS DEA-C01 (Developer Tools, Everything Else, Wrapping Up)
