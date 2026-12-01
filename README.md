@@ -45,73 +45,73 @@ A daily log of what I worked on and learned (outside of project commits).
 - Kane & Maarek AWS DEA-C01 prep (Introduction, Data Engineering Fundamentals, Storage, Database)
 
 ## 2026-11-15
-- took DEA-C01 baseline practice exam
+- Took DEA-C01 baseline practice exam
 
 ## 2026-11-11
-- define target titles and research
+- Define target titles and research
 
 ## 2026-11-09
-- review mock interview answers
+- Review mock interview answers
 
 ## 2026-11-08
-- mock interview on project
+- Mock interview on project
 
 ## 2026-11-07
-- finish national defense spending project and final review
+- Finish national defense spending project and final review
 
 ## 2026-10-22
-- grouping data plan questions into summary tables for the final phase of the project: PowerBI
+- Grouping data plan questions into summary tables for the final phase of the project: PowerBI
 
 ## 2026-10-06
-- currently in the extraction/s3 phase of national-defense-spend project
-- running into issue potentially related to office code and federal account changes due to DATA Act and other earlier year changes
+- Currently in the extraction/s3 phase of national-defense-spend project
+- Running into issue potentially related to office code and federal account changes due to DATA Act and other earlier year changes
 
 ## 2026-09-20
-- cleaning and categorizing the sample data by associating columns with respective fact and dimension model.
-- exploring usa spend api end points, decided on using download generation endpoint instead of row-level JSON as it caps at 10,000 records per query
+- Cleaning and categorizing the sample data by associating columns with respective fact and dimension model.
+- Exploring usa spend api end points, decided on using download generation endpoint instead of row-level JSON as it caps at 10,000 records per query
 
 ## 2026-09-18
-- so far have 19 core quetions across 13 categories for our project to answer. We have an additional 13 questions in the backlog
-- pull and review 050 contract/IDV sample data (bulk archive file)
+- So far have 19 core quetions across 13 categories for our project to answer. We have an additional 13 questions in the backlog
+- Pull and review 050 contract/IDV sample data (bulk archive file)
 
 ## 2026-09-17
-- write out data plan, at least 2 questions per category
+- Write out data plan, at least 2 questions per category
 
 ## 2026-09-16
-- decided on a project analyzing the US Federal Spending
-- deciding the agency scope, award type scope, and other angles this project will take
+- Decided on a project analyzing the US Federal Spending
+- Deciding the agency scope, award type scope, and other angles this project will take
 
 ## 2026-09-15
-- researching ideas for capstone project
+- Researching ideas for capstone project
 
 ## 2026-09-11
-- set up local Airflow via Docker Compose (WSL2, Docker Desktop). Make sure to use UTF-8/ASCII for AIRFLOW_UID in .env
+- Set up local Airflow via Docker Compose (WSL2, Docker Desktop). Make sure to use UTF-8/ASCII for AIRFLOW_UID in .env
 
 ## 2026-09-10
-- store raw data in s3 and query it directly with Athena
+- Store raw data in s3 and query it directly with Athena
 
 ## 2026-09-09
-- setting up AWS Redshift, learning about setting policies through root user / IAM user
-- migrated de-market-analysis to AWS: S3, IAM roles, Redshift Serverless, dbt (new `redshift` target alongside local DuckDB).
+- Setting up AWS Redshift, learning about setting policies through root user / IAM user
+- Migrated de-market-analysis to AWS: S3, IAM roles, Redshift Serverless, dbt (new `redshift` target alongside local DuckDB).
 
 ## 2026-09-07
-- finish de-market-analysis project, push to github
-- learn AWS Core Services: basics of AWS IAM, S3, and VPC
+- Finish de-market-analysis project, push to github
+- Learn AWS Core Services: basics of AWS IAM, S3, and VPC
 
 ## 2026-08-23
-- start data engineering market analysis project to build in dbt and gain insight
+- Start data engineering market analysis project to build in dbt and gain insight
 
 ## 2026-08-22
-- learn dbt Generic and Singular tests, use dbt AI for data test generation
-- test sources for data integrity, test models for transformation integrity
+- Learn dbt Generic and Singular tests, use dbt AI for data test generation
+- Test sources for data integrity, test models for transformation integrity
 - Finish documentation and deployment sections
 - Finished dbt Fundamentals (dbt Studio) course
 
 ## 2026-08-21
-- learn dbt Understanding Sources and Data Testing (unique, not_null, accepted_values, relationships)
+- Learn dbt Understanding Sources and Data Testing (unique, not_null, accepted_values, relationships)
 
 ## 2026-08-20
-- learn dbt concepts on models, modularity, the ref Macro, naming conventions (src, stg, int, fct, dim), and dbt cmds
+- Learn dbt concepts on models, modularity, the ref Macro, naming conventions (src, stg, int, fct, dim), and dbt cmds
 
 ## 2026-08-19
 - dbt and SnowFlake set up, working on dbt models
