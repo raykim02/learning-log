@@ -2,6 +2,9 @@
 
 A daily log of what I worked on and learned (outside of project commits).
 
+## 2026-11-30
+- LC SQL 50 (Advanced Select and Joins, Subqueries, Advanced String Functions / Regex / Clause)
+
 ## 2026-11-29
 - K&M AWS DEA-C01 Practice Test 1 Review, LC SQL 50 (Basic Aggregate Functions, Sorting and Grouping)
 
