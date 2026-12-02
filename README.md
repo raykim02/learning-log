@@ -2,6 +2,10 @@
 
 A daily log of what I worked on and learned (outside of project commits).
 
+## 2026-12-02
+- DataLemur SQL + LC Python (Two Pointers)
+- Tutorials Dojo Section-Based Exam --Data Security and Governance (DEA-C01)
+
 ## 2026-12-01
 - Tutorials Dojo Section-Based Exam --Data Operations and Support (DEA-C01)
 - DataLemur SQL + LC Python (Array/String)
