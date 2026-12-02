@@ -2,6 +2,10 @@
 
 A daily log of what I worked on and learned (outside of project commits).
 
+## 2026-12-01
+- Tutorials Dojo Section-Based Exam --Data Operations and Support (DEA-C01)
+- DataLemur SQL + LC Python (Array/String)
+
 ## 2026-11-30
 - LC SQL 50 (Advanced Select and Joins, Subqueries, Advanced String Functions / Regex / Clause)
 - Tutorials Dojo Section-Based Exam --Data Ingestion and Transformation (DEA-C01)
