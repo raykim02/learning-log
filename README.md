@@ -2,6 +2,9 @@
 
 A daily log of what I worked on and learned (outside of project commits).
 
+## 2026-12-04
+- DataLemur SQL + LC Python (Sliding Window)
+
 ## 2026-12-03
 - DataLemur SQL + LC Python (Two Pointers)
 
