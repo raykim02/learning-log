@@ -3,6 +3,9 @@
 A daily log of what I worked on and learned (outside of project commits).
 
 ## 2026-12-06
+- LC Python (Prefix Sum)
+
+## 2026-12-06
 - DataLemur SQL
 
 ## 2026-12-05
