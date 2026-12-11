@@ -2,6 +2,9 @@
 
 A daily log of what I worked on and learned (outside of project commits).
 
+## 2026-12-10
+- DataLemur SQL + LC Python (Stack)
+
 ## 2026-12-09
 - DataLemur SQL + LC Python (Hash Map / Set)
 
