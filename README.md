@@ -2,6 +2,9 @@
 
 A daily log of what I worked on and learned (outside of project commits).
 
+## 2026-12-14
+- DataLemur SQL
+
 ## 2026-12-13
 - Review Udemy Section 16 practice exam v1.1
 
